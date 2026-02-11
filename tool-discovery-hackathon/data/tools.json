@@ -1,0 +1,1266 @@
+[
+  {
+    "tool_id": "tool_001",
+    "category": "Monitoring",
+    "tool_name": "AcmeSoftMonitoring1",
+    "tool_description": "AcmeSoftMonitoring1 by AcmeSoft provides real-time metric collection, alerting and dashboards to detect system issues quickly.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/acmesoftmonitoring1",
+    "tags": [
+      "monitoring",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_002",
+    "category": "Monitoring",
+    "tool_name": "ObservaCorpMonitoring2",
+    "tool_description": "ObservaCorpMonitoring2 by ObservaCorp provides real-time metric collection, alerting and dashboards to detect system issues quickly.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/observacorpmonitoring2",
+    "tags": [
+      "monitoring",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_003",
+    "category": "Monitoring",
+    "tool_name": "PulseTechMonitoring3",
+    "tool_description": "PulseTechMonitoring3 by PulseTech provides real-time metric collection, alerting and dashboards to detect system issues quickly.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/pulsetechmonitoring3",
+    "tags": [
+      "monitoring",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_004",
+    "category": "Monitoring",
+    "tool_name": "AcmeSoftMonitoring4",
+    "tool_description": "AcmeSoftMonitoring4 by AcmeSoft provides real-time metric collection, alerting and dashboards to detect system issues quickly.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/acmesoftmonitoring4",
+    "tags": [
+      "monitoring",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_005",
+    "category": "Monitoring",
+    "tool_name": "ObservaCorpMonitoring5",
+    "tool_description": "ObservaCorpMonitoring5 by ObservaCorp provides real-time metric collection, alerting and dashboards to detect system issues quickly.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/observacorpmonitoring5",
+    "tags": [
+      "monitoring",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_006",
+    "category": "Monitoring",
+    "tool_name": "PulseTechMonitoring6",
+    "tool_description": "PulseTechMonitoring6 by PulseTech provides real-time metric collection, alerting and dashboards to detect system issues quickly.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/pulsetechmonitoring6",
+    "tags": [
+      "monitoring",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_007",
+    "category": "Monitoring",
+    "tool_name": "AcmeSoftMonitoring7",
+    "tool_description": "AcmeSoftMonitoring7 by AcmeSoft provides real-time metric collection, alerting and dashboards to detect system issues quickly.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/acmesoftmonitoring7",
+    "tags": [
+      "monitoring",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_008",
+    "category": "Monitoring",
+    "tool_name": "ObservaCorpMonitoring8",
+    "tool_description": "ObservaCorpMonitoring8 by ObservaCorp provides real-time metric collection, alerting and dashboards to detect system issues quickly.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/observacorpmonitoring8",
+    "tags": [
+      "monitoring",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_009",
+    "category": "CI/CD",
+    "tool_name": "FlowForgeCICD1",
+    "tool_description": "FlowForgeCICD1 by FlowForge automates builds, tests and deployments with pipeline orchestration.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/flowforgecicd1",
+    "tags": [
+      "ci/cd",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_010",
+    "category": "CI/CD",
+    "tool_name": "PipeRunCICD2",
+    "tool_description": "PipeRunCICD2 by PipeRun automates builds, tests and deployments with pipeline orchestration.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/piperuncicd2",
+    "tags": [
+      "ci/cd",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_011",
+    "category": "CI/CD",
+    "tool_name": "BuildWaveCICD3",
+    "tool_description": "BuildWaveCICD3 by BuildWave automates builds, tests and deployments with pipeline orchestration.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/buildwavecicd3",
+    "tags": [
+      "ci/cd",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_012",
+    "category": "CI/CD",
+    "tool_name": "FlowForgeCICD4",
+    "tool_description": "FlowForgeCICD4 by FlowForge automates builds, tests and deployments with pipeline orchestration.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/flowforgecicd4",
+    "tags": [
+      "ci/cd",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_013",
+    "category": "CI/CD",
+    "tool_name": "PipeRunCICD5",
+    "tool_description": "PipeRunCICD5 by PipeRun automates builds, tests and deployments with pipeline orchestration.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/piperuncicd5",
+    "tags": [
+      "ci/cd",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_014",
+    "category": "CI/CD",
+    "tool_name": "BuildWaveCICD6",
+    "tool_description": "BuildWaveCICD6 by BuildWave automates builds, tests and deployments with pipeline orchestration.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/buildwavecicd6",
+    "tags": [
+      "ci/cd",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_015",
+    "category": "CI/CD",
+    "tool_name": "FlowForgeCICD7",
+    "tool_description": "FlowForgeCICD7 by FlowForge automates builds, tests and deployments with pipeline orchestration.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/flowforgecicd7",
+    "tags": [
+      "ci/cd",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_016",
+    "category": "CI/CD",
+    "tool_name": "PipeRunCICD8",
+    "tool_description": "PipeRunCICD8 by PipeRun automates builds, tests and deployments with pipeline orchestration.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/piperuncicd8",
+    "tags": [
+      "ci/cd",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_017",
+    "category": "API Testing",
+    "tool_name": "ReqCheckAPITesting1",
+    "tool_description": "ReqCheckAPITesting1 by ReqCheck enables contract, functional and load testing for HTTP APIs.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/reqcheckapitesting1",
+    "tags": [
+      "api testing",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_018",
+    "category": "API Testing",
+    "tool_name": "APISimAPITesting2",
+    "tool_description": "APISimAPITesting2 by APISim enables contract, functional and load testing for HTTP APIs.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/apisimapitesting2",
+    "tags": [
+      "api testing",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_019",
+    "category": "API Testing",
+    "tool_name": "PostForgeAPITesting3",
+    "tool_description": "PostForgeAPITesting3 by PostForge enables contract, functional and load testing for HTTP APIs.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/postforgeapitesting3",
+    "tags": [
+      "api testing",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_020",
+    "category": "API Testing",
+    "tool_name": "ReqCheckAPITesting4",
+    "tool_description": "ReqCheckAPITesting4 by ReqCheck enables contract, functional and load testing for HTTP APIs.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/reqcheckapitesting4",
+    "tags": [
+      "api testing",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_021",
+    "category": "API Testing",
+    "tool_name": "APISimAPITesting5",
+    "tool_description": "APISimAPITesting5 by APISim enables contract, functional and load testing for HTTP APIs.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/apisimapitesting5",
+    "tags": [
+      "api testing",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_022",
+    "category": "API Testing",
+    "tool_name": "PostForgeAPITesting6",
+    "tool_description": "PostForgeAPITesting6 by PostForge enables contract, functional and load testing for HTTP APIs.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/postforgeapitesting6",
+    "tags": [
+      "api testing",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_023",
+    "category": "API Testing",
+    "tool_name": "ReqCheckAPITesting7",
+    "tool_description": "ReqCheckAPITesting7 by ReqCheck enables contract, functional and load testing for HTTP APIs.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/reqcheckapitesting7",
+    "tags": [
+      "api testing",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_024",
+    "category": "API Testing",
+    "tool_name": "APISimAPITesting8",
+    "tool_description": "APISimAPITesting8 by APISim enables contract, functional and load testing for HTTP APIs.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/apisimapitesting8",
+    "tags": [
+      "api testing",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_025",
+    "category": "Logging",
+    "tool_name": "LogicaLogging1",
+    "tool_description": "LogicaLogging1 by Logica centralizes application logs with search and retention controls.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/logicalogging1",
+    "tags": [
+      "logging",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_026",
+    "category": "Logging",
+    "tool_name": "StreamLogLogging2",
+    "tool_description": "StreamLogLogging2 by StreamLog centralizes application logs with search and retention controls.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/streamloglogging2",
+    "tags": [
+      "logging",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_027",
+    "category": "Logging",
+    "tool_name": "TraceHubLogging3",
+    "tool_description": "TraceHubLogging3 by TraceHub centralizes application logs with search and retention controls.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/tracehublogging3",
+    "tags": [
+      "logging",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_028",
+    "category": "Logging",
+    "tool_name": "LogicaLogging4",
+    "tool_description": "LogicaLogging4 by Logica centralizes application logs with search and retention controls.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/logicalogging4",
+    "tags": [
+      "logging",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_029",
+    "category": "Logging",
+    "tool_name": "StreamLogLogging5",
+    "tool_description": "StreamLogLogging5 by StreamLog centralizes application logs with search and retention controls.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/streamloglogging5",
+    "tags": [
+      "logging",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_030",
+    "category": "Logging",
+    "tool_name": "TraceHubLogging6",
+    "tool_description": "TraceHubLogging6 by TraceHub centralizes application logs with search and retention controls.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/tracehublogging6",
+    "tags": [
+      "logging",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_031",
+    "category": "Logging",
+    "tool_name": "LogicaLogging7",
+    "tool_description": "LogicaLogging7 by Logica centralizes application logs with search and retention controls.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/logicalogging7",
+    "tags": [
+      "logging",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_032",
+    "category": "Logging",
+    "tool_name": "StreamLogLogging8",
+    "tool_description": "StreamLogLogging8 by StreamLog centralizes application logs with search and retention controls.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/streamloglogging8",
+    "tags": [
+      "logging",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_033",
+    "category": "Database",
+    "tool_name": "DataCoreDatabase1",
+    "tool_description": "DataCoreDatabase1 by DataCore helps with schema migrations, backups and performance tuning.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/datacoredatabase1",
+    "tags": [
+      "database",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_034",
+    "category": "Database",
+    "tool_name": "TableWorksDatabase2",
+    "tool_description": "TableWorksDatabase2 by TableWorks helps with schema migrations, backups and performance tuning.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/tableworksdatabase2",
+    "tags": [
+      "database",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_035",
+    "category": "Database",
+    "tool_name": "StoreSphereDatabase3",
+    "tool_description": "StoreSphereDatabase3 by StoreSphere helps with schema migrations, backups and performance tuning.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/storespheredatabase3",
+    "tags": [
+      "database",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_036",
+    "category": "Database",
+    "tool_name": "DataCoreDatabase4",
+    "tool_description": "DataCoreDatabase4 by DataCore helps with schema migrations, backups and performance tuning.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/datacoredatabase4",
+    "tags": [
+      "database",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_037",
+    "category": "Database",
+    "tool_name": "TableWorksDatabase5",
+    "tool_description": "TableWorksDatabase5 by TableWorks helps with schema migrations, backups and performance tuning.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/tableworksdatabase5",
+    "tags": [
+      "database",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_038",
+    "category": "Database",
+    "tool_name": "StoreSphereDatabase6",
+    "tool_description": "StoreSphereDatabase6 by StoreSphere helps with schema migrations, backups and performance tuning.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/storespheredatabase6",
+    "tags": [
+      "database",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_039",
+    "category": "Database",
+    "tool_name": "DataCoreDatabase7",
+    "tool_description": "DataCoreDatabase7 by DataCore helps with schema migrations, backups and performance tuning.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/datacoredatabase7",
+    "tags": [
+      "database",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_040",
+    "category": "Database",
+    "tool_name": "TableWorksDatabase8",
+    "tool_description": "TableWorksDatabase8 by TableWorks helps with schema migrations, backups and performance tuning.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/tableworksdatabase8",
+    "tags": [
+      "database",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_041",
+    "category": "Security",
+    "tool_name": "ShieldWorksSecurity1",
+    "tool_description": "ShieldWorksSecurity1 by ShieldWorks scans for vulnerabilities and helps enforce access controls.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/shieldworkssecurity1",
+    "tags": [
+      "security",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_042",
+    "category": "Security",
+    "tool_name": "SecureNetSecurity2",
+    "tool_description": "SecureNetSecurity2 by SecureNet scans for vulnerabilities and helps enforce access controls.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/securenetsecurity2",
+    "tags": [
+      "security",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_043",
+    "category": "Security",
+    "tool_name": "GuardPointSecurity3",
+    "tool_description": "GuardPointSecurity3 by GuardPoint scans for vulnerabilities and helps enforce access controls.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/guardpointsecurity3",
+    "tags": [
+      "security",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_044",
+    "category": "Security",
+    "tool_name": "ShieldWorksSecurity4",
+    "tool_description": "ShieldWorksSecurity4 by ShieldWorks scans for vulnerabilities and helps enforce access controls.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/shieldworkssecurity4",
+    "tags": [
+      "security",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_045",
+    "category": "Security",
+    "tool_name": "SecureNetSecurity5",
+    "tool_description": "SecureNetSecurity5 by SecureNet scans for vulnerabilities and helps enforce access controls.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/securenetsecurity5",
+    "tags": [
+      "security",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_046",
+    "category": "Security",
+    "tool_name": "GuardPointSecurity6",
+    "tool_description": "GuardPointSecurity6 by GuardPoint scans for vulnerabilities and helps enforce access controls.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/guardpointsecurity6",
+    "tags": [
+      "security",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_047",
+    "category": "Security",
+    "tool_name": "ShieldWorksSecurity7",
+    "tool_description": "ShieldWorksSecurity7 by ShieldWorks scans for vulnerabilities and helps enforce access controls.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/shieldworkssecurity7",
+    "tags": [
+      "security",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_048",
+    "category": "Security",
+    "tool_name": "SecureNetSecurity8",
+    "tool_description": "SecureNetSecurity8 by SecureNet scans for vulnerabilities and helps enforce access controls.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/securenetsecurity8",
+    "tags": [
+      "security",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_049",
+    "category": "Collaboration",
+    "tool_name": "TeamFlowCollaboration1",
+    "tool_description": "TeamFlowCollaboration1 by TeamFlow supports issue tracking, documentation and team communication.",
+    "platform": [
+      "SaaS",
+      "Web"
+    ],
+    "url": "https://www.example.com/teamflowcollaboration1",
+    "tags": [
+      "collaboration",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_050",
+    "category": "Collaboration",
+    "tool_name": "CollaboProCollaboration2",
+    "tool_description": "CollaboProCollaboration2 by CollaboPro supports issue tracking, documentation and team communication.",
+    "platform": [
+      "SaaS",
+      "Web"
+    ],
+    "url": "https://www.example.com/collaboprocollaboration2",
+    "tags": [
+      "collaboration",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_051",
+    "category": "Collaboration",
+    "tool_name": "SyncBaseCollaboration3",
+    "tool_description": "SyncBaseCollaboration3 by SyncBase supports issue tracking, documentation and team communication.",
+    "platform": [
+      "SaaS",
+      "Web"
+    ],
+    "url": "https://www.example.com/syncbasecollaboration3",
+    "tags": [
+      "collaboration",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_052",
+    "category": "Collaboration",
+    "tool_name": "TeamFlowCollaboration4",
+    "tool_description": "TeamFlowCollaboration4 by TeamFlow supports issue tracking, documentation and team communication.",
+    "platform": [
+      "SaaS",
+      "Web"
+    ],
+    "url": "https://www.example.com/teamflowcollaboration4",
+    "tags": [
+      "collaboration",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_053",
+    "category": "Collaboration",
+    "tool_name": "CollaboProCollaboration5",
+    "tool_description": "CollaboProCollaboration5 by CollaboPro supports issue tracking, documentation and team communication.",
+    "platform": [
+      "SaaS",
+      "Web"
+    ],
+    "url": "https://www.example.com/collaboprocollaboration5",
+    "tags": [
+      "collaboration",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_054",
+    "category": "Collaboration",
+    "tool_name": "SyncBaseCollaboration6",
+    "tool_description": "SyncBaseCollaboration6 by SyncBase supports issue tracking, documentation and team communication.",
+    "platform": [
+      "SaaS",
+      "Web"
+    ],
+    "url": "https://www.example.com/syncbasecollaboration6",
+    "tags": [
+      "collaboration",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_055",
+    "category": "Collaboration",
+    "tool_name": "TeamFlowCollaboration7",
+    "tool_description": "TeamFlowCollaboration7 by TeamFlow supports issue tracking, documentation and team communication.",
+    "platform": [
+      "SaaS",
+      "Web"
+    ],
+    "url": "https://www.example.com/teamflowcollaboration7",
+    "tags": [
+      "collaboration",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_056",
+    "category": "Collaboration",
+    "tool_name": "CollaboProCollaboration8",
+    "tool_description": "CollaboProCollaboration8 by CollaboPro supports issue tracking, documentation and team communication.",
+    "platform": [
+      "SaaS",
+      "Web"
+    ],
+    "url": "https://www.example.com/collaboprocollaboration8",
+    "tags": [
+      "collaboration",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_057",
+    "category": "Debugging",
+    "tool_name": "BugFinderDebugging1",
+    "tool_description": "BugFinderDebugging1 by BugFinder aids runtime inspection, tracing and stack analysis.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/bugfinderdebugging1",
+    "tags": [
+      "debugging",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_058",
+    "category": "Debugging",
+    "tool_name": "TraceMateDebugging2",
+    "tool_description": "TraceMateDebugging2 by TraceMate aids runtime inspection, tracing and stack analysis.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/tracematedebugging2",
+    "tags": [
+      "debugging",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_059",
+    "category": "Debugging",
+    "tool_name": "InspectlyDebugging3",
+    "tool_description": "InspectlyDebugging3 by Inspectly aids runtime inspection, tracing and stack analysis.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/inspectlydebugging3",
+    "tags": [
+      "debugging",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_060",
+    "category": "Debugging",
+    "tool_name": "BugFinderDebugging4",
+    "tool_description": "BugFinderDebugging4 by BugFinder aids runtime inspection, tracing and stack analysis.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/bugfinderdebugging4",
+    "tags": [
+      "debugging",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_061",
+    "category": "Debugging",
+    "tool_name": "TraceMateDebugging5",
+    "tool_description": "TraceMateDebugging5 by TraceMate aids runtime inspection, tracing and stack analysis.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/tracematedebugging5",
+    "tags": [
+      "debugging",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_062",
+    "category": "Debugging",
+    "tool_name": "InspectlyDebugging6",
+    "tool_description": "InspectlyDebugging6 by Inspectly aids runtime inspection, tracing and stack analysis.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/inspectlydebugging6",
+    "tags": [
+      "debugging",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_063",
+    "category": "Debugging",
+    "tool_name": "BugFinderDebugging7",
+    "tool_description": "BugFinderDebugging7 by BugFinder aids runtime inspection, tracing and stack analysis.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/bugfinderdebugging7",
+    "tags": [
+      "debugging",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_064",
+    "category": "Debugging",
+    "tool_name": "TraceMateDebugging8",
+    "tool_description": "TraceMateDebugging8 by TraceMate aids runtime inspection, tracing and stack analysis.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/tracematedebugging8",
+    "tags": [
+      "debugging",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_065",
+    "category": "Automation",
+    "tool_name": "AutoPilotAutomation1",
+    "tool_description": "AutoPilotAutomation1 by AutoPilot orchestrates repetitive tasks and scheduled workflows.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/autopilotautomation1",
+    "tags": [
+      "automation",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_066",
+    "category": "Automation",
+    "tool_name": "TaskLoopAutomation2",
+    "tool_description": "TaskLoopAutomation2 by TaskLoop orchestrates repetitive tasks and scheduled workflows.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/taskloopautomation2",
+    "tags": [
+      "automation",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_067",
+    "category": "Automation",
+    "tool_name": "RoboFlowAutomation3",
+    "tool_description": "RoboFlowAutomation3 by RoboFlow orchestrates repetitive tasks and scheduled workflows.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/roboflowautomation3",
+    "tags": [
+      "automation",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_068",
+    "category": "Automation",
+    "tool_name": "AutoPilotAutomation4",
+    "tool_description": "AutoPilotAutomation4 by AutoPilot orchestrates repetitive tasks and scheduled workflows.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/autopilotautomation4",
+    "tags": [
+      "automation",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_069",
+    "category": "Automation",
+    "tool_name": "TaskLoopAutomation5",
+    "tool_description": "TaskLoopAutomation5 by TaskLoop orchestrates repetitive tasks and scheduled workflows.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/taskloopautomation5",
+    "tags": [
+      "automation",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_070",
+    "category": "Automation",
+    "tool_name": "RoboFlowAutomation6",
+    "tool_description": "RoboFlowAutomation6 by RoboFlow orchestrates repetitive tasks and scheduled workflows.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/roboflowautomation6",
+    "tags": [
+      "automation",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_071",
+    "category": "Automation",
+    "tool_name": "AutoPilotAutomation7",
+    "tool_description": "AutoPilotAutomation7 by AutoPilot orchestrates repetitive tasks and scheduled workflows.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/autopilotautomation7",
+    "tags": [
+      "automation",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_072",
+    "category": "Automation",
+    "tool_name": "TaskLoopAutomation8",
+    "tool_description": "TaskLoopAutomation8 by TaskLoop orchestrates repetitive tasks and scheduled workflows.",
+    "platform": [
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "url": "https://www.example.com/taskloopautomation8",
+    "tags": [
+      "automation",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_073",
+    "category": "Analytics",
+    "tool_name": "InsightIQAnalytics1",
+    "tool_description": "InsightIQAnalytics1 by InsightIQ builds dashboards and performs metrics analysis for insights.",
+    "platform": [
+      "SaaS",
+      "Web"
+    ],
+    "url": "https://www.example.com/insightiqanalytics1",
+    "tags": [
+      "analytics",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_074",
+    "category": "Analytics",
+    "tool_name": "MetricSenseAnalytics2",
+    "tool_description": "MetricSenseAnalytics2 by MetricSense builds dashboards and performs metrics analysis for insights.",
+    "platform": [
+      "SaaS",
+      "Web"
+    ],
+    "url": "https://www.example.com/metricsenseanalytics2",
+    "tags": [
+      "analytics",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_075",
+    "category": "Analytics",
+    "tool_name": "AnalyticaAnalytics3",
+    "tool_description": "AnalyticaAnalytics3 by Analytica builds dashboards and performs metrics analysis for insights.",
+    "platform": [
+      "SaaS",
+      "Web"
+    ],
+    "url": "https://www.example.com/analyticaanalytics3",
+    "tags": [
+      "analytics",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_076",
+    "category": "Analytics",
+    "tool_name": "InsightIQAnalytics4",
+    "tool_description": "InsightIQAnalytics4 by InsightIQ builds dashboards and performs metrics analysis for insights.",
+    "platform": [
+      "SaaS",
+      "Web"
+    ],
+    "url": "https://www.example.com/insightiqanalytics4",
+    "tags": [
+      "analytics",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_077",
+    "category": "Analytics",
+    "tool_name": "MetricSenseAnalytics5",
+    "tool_description": "MetricSenseAnalytics5 by MetricSense builds dashboards and performs metrics analysis for insights.",
+    "platform": [
+      "SaaS",
+      "Web"
+    ],
+    "url": "https://www.example.com/metricsenseanalytics5",
+    "tags": [
+      "analytics",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_078",
+    "category": "Analytics",
+    "tool_name": "AnalyticaAnalytics6",
+    "tool_description": "AnalyticaAnalytics6 by Analytica builds dashboards and performs metrics analysis for insights.",
+    "platform": [
+      "SaaS",
+      "Web"
+    ],
+    "url": "https://www.example.com/analyticaanalytics6",
+    "tags": [
+      "analytics",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_079",
+    "category": "Analytics",
+    "tool_name": "InsightIQAnalytics7",
+    "tool_description": "InsightIQAnalytics7 by InsightIQ builds dashboards and performs metrics analysis for insights.",
+    "platform": [
+      "SaaS",
+      "Web"
+    ],
+    "url": "https://www.example.com/insightiqanalytics7",
+    "tags": [
+      "analytics",
+      "developer-tool"
+    ]
+  },
+  {
+    "tool_id": "tool_080",
+    "category": "Analytics",
+    "tool_name": "MetricSenseAnalytics8",
+    "tool_description": "MetricSenseAnalytics8 by MetricSense builds dashboards and performs metrics analysis for insights.",
+    "platform": [
+      "SaaS",
+      "Web"
+    ],
+    "url": "https://www.example.com/metricsenseanalytics8",
+    "tags": [
+      "analytics",
+      "developer-tool"
+    ]
+  }
+]
